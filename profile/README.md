@@ -1,5 +1,3 @@
-<img src="xpilot-icon.png" alt="XPilot" width="72" align="right">
-
 # XPilot
 
 **Multiplayer space action since 1991.** Thrust, shoot, and steal the
